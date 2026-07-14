@@ -1,0 +1,16 @@
+<!Doctype html>
+<html>
+<head>
+<body>
+    <h2>Registrationform>
+</head>
+<body>
+    <h2>Registrationfom></body>
+<form>
+    <label>Name:</label>
+<input type:text placeholder:"enter your name"><br></br>
+<label>email:</label>
+<button type="submit"</button><br><br>
+</form>
+</body>
+</html>
